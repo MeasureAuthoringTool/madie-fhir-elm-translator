@@ -14,7 +14,7 @@
   <description>Translates CQL to ELM for MADiE</description>
 
   <properties>
-    <cqframework.version>5.6.1</cqframework.version>
+    <cqframework.version>5.9.0</cqframework.version>
     <hapi.fhir.version>9.0.0</hapi.fhir.version>
     <java.version>17</java.version>
     <mvn.checkstyle.file>madie-checkstyle.xml</mvn.checkstyle.file>
@@ -29,8 +29,8 @@
       <!-- Override transitive Jackson 3 version used by spring boot to resolve critical sec vuln-->
       <dependency>
         <groupId>tools.jackson.core</groupId>
-      	<artifactId>jackson-databind</artifactId>
-      	<version>3.1.8</version>
+        <artifactId>jackson-databind</artifactId>
+        <version>3.1.8</version>
       </dependency>
       <!-- Override transitive Jackson 2 version used by okta and cqframework to resolve critical sec vuln-->
       <dependency>
