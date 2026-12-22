@@ -14,7 +14,6 @@
   <description>Translates CQL to ELM for MADiE</description>
 
   <properties>
-    <cqframework.version>5.9.0</cqframework.version>
     <hapi.fhir.version>9.0.0</hapi.fhir.version>
     <java.version>17</java.version>
     <mvn.checkstyle.file>madie-checkstyle.xml</mvn.checkstyle.file>
